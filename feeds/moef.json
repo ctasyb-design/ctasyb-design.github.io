@@ -2,8 +2,15 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "title": "아세안+3 거시경제조사기구(AMRO)  2026 연례협의 실시",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080089",
+      "date": "2026-11-29",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "시장상황점검회의 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080084",
@@ -273,13 +280,6 @@
     {
       "title": "이형일 부총리, 취임 후 첫 재경관 화상회의 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079918",
-      "date": "2026-11-11",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "아세안+3 역내 위기 대응 역량을 강화하는 신속금융 프로그램(RFF) 시행",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079919",
       "date": "2026-11-11",
       "summary": "",
       "tax": false

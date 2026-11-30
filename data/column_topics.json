@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -48,19 +48,22 @@
    "no": 27,
    "category": "증여세",
    "topic": "손주 세대생략 증여 할증과세",
-   "status": "pending"
+   "status": "done",
+   "id": "generation-skipping-gift-surcharge"
   },
   {
    "no": 28,
    "category": "종합소득세",
    "topic": "부동산 임대소득 신고(주택·상가)",
-   "status": "pending"
+   "status": "done",
+   "id": "rental-income-filing-housing-commercial"
   },
   {
    "no": 29,
    "category": "부가가치세",
    "topic": "간이과세자 기준과 전환 시기",
-   "status": "pending"
+   "status": "done",
+   "id": "simplified-vat-threshold-conversion"
   },
   {
    "no": 30,

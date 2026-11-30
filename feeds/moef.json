@@ -2,8 +2,22 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "title": "'26.10월 국세수입 동향",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080086",
+      "date": "2026-11-30",
+      "summary": "",
+      "tax": true
+    },
+    {
+      "title": "'26.10월 산업활동동향 및 평가",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080090",
+      "date": "2026-11-30",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "아세안+3 거시경제조사기구(AMRO)  2026 연례협의 실시",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080089",
@@ -266,20 +280,6 @@
     {
       "title": "새로운 성장동력 발굴을 위한 「2026 초혁신경제 포럼」 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079907",
-      "date": "2026-11-11",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "제13차 관계부처 합동 일자리전담반(TF) 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079914",
-      "date": "2026-11-11",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "이형일 부총리, 취임 후 첫 재경관 화상회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079918",
       "date": "2026-11-11",
       "summary": "",
       "tax": false

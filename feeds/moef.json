@@ -2,8 +2,43 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "title": "'26.11월 소비자물가 동향",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080117",
+      "date": "2026-12-02",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "물가관계차관회의 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080113",
+      "date": "2026-12-02",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "산업 경쟁력 강화 및 민생 안정을 위해  내년도 할당관세 추진",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080110",
+      "date": "2026-12-02",
+      "summary": "",
+      "tax": true
+    },
+    {
+      "title": "「전기차 산업 경쟁력 강화방안」 발표",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080111",
+      "date": "2026-12-02",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "비상경제장관회의 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080112",
+      "date": "2026-12-02",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "한일 양자간 통화스왑 연장 계약 체결",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080102",
@@ -246,41 +281,6 @@
       "title": "[보도참고] 2026년 11월 최근 경제동향",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079950",
       "date": "2026-11-13",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "제18회 국제금융기구 채용설명회 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079925",
-      "date": "2026-11-12",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "범부처 민생안정지원단, 청년 취업지원 현장 점검",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079929",
-      "date": "2026-11-12",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "양극화 대응 TF 총괄반 1차 회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079934",
-      "date": "2026-11-12",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "국방분야 혁신제품 최초 지정",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079935",
-      "date": "2026-11-12",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "영남권 메가프로젝트 이행 점검 TF 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079927",
-      "date": "2026-11-11",
       "summary": "",
       "tax": false
     },

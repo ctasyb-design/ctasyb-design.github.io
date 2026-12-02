@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -90,19 +90,22 @@
    "no": 33,
    "category": "양도소득세",
    "topic": "재건축·재개발 입주권 양도세 계산",
-   "status": "pending"
+   "status": "done",
+   "id": "redevelopment-member-right-transfer-tax"
   },
   {
    "no": 34,
    "category": "증여세",
    "topic": "증여 후 반환·재증여의 세금",
-   "status": "pending"
+   "status": "done",
+   "id": "gift-return-regift-timing"
   },
   {
    "no": 35,
    "category": "상속세",
    "topic": "상속 포기·한정승인 판단",
-   "status": "pending"
+   "status": "done",
+   "id": "inheritance-renounce-limited-acceptance"
   },
   {
    "no": 36,

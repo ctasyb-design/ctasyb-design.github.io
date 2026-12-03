@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -111,19 +111,22 @@
    "no": 36,
    "category": "종합소득세",
    "topic": "주택임대 분리과세 2천만원 이하",
-   "status": "pending"
+   "status": "done",
+   "id": "housing-rental-separate-taxation"
   },
   {
    "no": 37,
    "category": "양도소득세",
    "topic": "농지 양도세 8년 자경 감면",
-   "status": "pending"
+   "status": "done",
+   "id": "farmland-self-farming-8year-reduction"
   },
   {
    "no": 38,
    "category": "법인세",
    "topic": "법인 대표 급여·배당 비율 설계",
-   "status": "pending"
+   "status": "done",
+   "id": "ceo-salary-dividend-mix"
   },
   {
    "no": 39,

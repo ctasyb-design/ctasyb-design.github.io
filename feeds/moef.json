@@ -2,8 +2,36 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "title": "「외국환거래법」 일부개정법률 등 시행",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080120",
+      "date": "2026-12-03",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "범부처 민생안정지원단, 소공인 지원 현장 방문",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080125",
+      "date": "2026-12-03",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "[보도참고] 2026년 가계금융복지조사 주요내용 및 시사점",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080133",
+      "date": "2026-12-03",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "[보도참고] 중소기업 및 소상공인 관련 달라지는 조세제도",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080140",
+      "date": "2026-12-03",
+      "summary": "",
+      "tax": true
+    },
     {
       "title": "'26.11월 소비자물가 동향",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080117",
@@ -35,6 +63,13 @@
     {
       "title": "비상경제장관회의 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080112",
+      "date": "2026-12-02",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "[보도참고] 정부, 정년연장 특위 법안 발의 결정 존중",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080130",
       "date": "2026-12-02",
       "summary": "",
       "tax": false
@@ -246,41 +281,6 @@
       "title": "전략경제자문단 AI에이전트커머스분과 현장방문",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079966",
       "date": "2026-11-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "국유재산 안전관리 체계 고도화 추진",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079967",
-      "date": "2026-11-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "경제현안간담회 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079962",
-      "date": "2026-11-15",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "한국 주도로 9개국이 참여하는 글로벌 고신뢰 탄소시장(GVCM) 협력 기반 마련",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079961",
-      "date": "2026-11-15",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "권대영 1차관, 「월급방위대 TF」 킥오프 회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079949",
-      "date": "2026-11-13",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "[보도참고] 2026년 11월 최근 경제동향",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079950",
-      "date": "2026-11-13",
       "summary": "",
       "tax": false
     },

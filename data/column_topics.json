@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -132,19 +132,22 @@
    "no": 39,
    "category": "증여세",
    "topic": "저가 양수에 따른 증여의제",
-   "status": "pending"
+   "status": "done",
+   "id": "below-market-family-transfer-gift"
   },
   {
    "no": 40,
    "category": "종합소득세",
    "topic": "금융소득 종합과세 2천만원 기준",
-   "status": "pending"
+   "status": "done",
+   "id": "financial-income-comprehensive-20m"
   },
   {
    "no": 41,
    "category": "부가가치세",
    "topic": "면세사업자 사업장현황신고",
-   "status": "pending"
+   "status": "done",
+   "id": "tax-exempt-business-status-report"
   },
   {
    "no": 42,

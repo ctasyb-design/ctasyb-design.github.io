@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -153,19 +153,22 @@
    "no": 42,
    "category": "상속세",
    "topic": "가업상속공제 요건과 사후관리",
-   "status": "pending"
+   "status": "done",
+   "id": "family-business-inheritance-deduction"
   },
   {
    "no": 43,
    "category": "세액공제·감면",
    "topic": "중소기업 특별세액감면",
-   "status": "pending"
+   "status": "done",
+   "id": "sme-special-tax-reduction"
   },
   {
    "no": 44,
    "category": "재산세·종합부동산세",
    "topic": "종부세 1세대 1주택 공제와 세액공제",
-   "status": "pending"
+   "status": "done",
+   "id": "cpt-one-house-deduction-credit"
   },
   {
    "no": 45,

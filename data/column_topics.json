@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -174,19 +174,22 @@
    "no": 45,
    "category": "양도소득세",
    "topic": "공익사업 수용 시 양도세 감면",
-   "status": "pending"
+   "status": "done",
+   "id": "public-project-expropriation-tax-reduction"
   },
   {
    "no": 46,
    "category": "증여세",
    "topic": "특수관계 법인과의 거래 증여의제",
-   "status": "pending"
+   "status": "done",
+   "id": "related-company-business-transfer-gift"
   },
   {
    "no": 47,
    "category": "상속세",
    "topic": "영농상속공제",
-   "status": "pending"
+   "status": "done",
+   "id": "farming-inheritance-deduction"
   },
   {
    "no": 48,

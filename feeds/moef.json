@@ -2,8 +2,29 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "title": "2026년 12월 물가연동국고채 종목별 연동계수",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080159",
+      "date": "2026-12-07",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "국제탄소시장 투자포럼에서 온실가스 감축사업 발굴과 투자 기회 모색",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080152",
+      "date": "2026-12-07",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "AI 활용 부정행위 방지 가이드라인 배포,  공공기관 채용시험 대응 강화",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080158",
+      "date": "2026-12-07",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "교실·지역 현장에서 빛난 교육 우수사례 선정, '2026 대한민국 경제교육대상' 시상",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080139",
@@ -259,27 +280,6 @@
     {
       "title": "국산 중고차 수출 원산지 증명 간소화 추진",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079957",
-      "date": "2026-11-18",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "경남창원 수출플러스간담회 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079984",
-      "date": "2026-11-18",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "대외경제협력기금-시민사회 간담회 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079991",
-      "date": "2026-11-18",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "「양극화 대응 TF」 세대 격차 완화반 1차 회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079988",
       "date": "2026-11-18",
       "summary": "",
       "tax": false

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -195,37 +195,43 @@
    "no": 48,
    "category": "종합소득세",
    "topic": "연금소득 분리과세 1,500만원",
-   "status": "pending"
+   "status": "done",
+   "id": "private-pension-separate-taxation-15m"
   },
   {
    "no": 49,
    "category": "양도소득세",
    "topic": "비사업용 토지 판단과 중과세율",
-   "status": "pending"
+   "status": "done",
+   "id": "non-business-land-surcharge"
   },
   {
    "no": 50,
    "category": "법인세",
    "topic": "법인 차량 비용 처리 한도",
-   "status": "pending"
+   "status": "done",
+   "id": "corporate-car-expense-limit"
   },
   {
    "no": 51,
    "category": "증여세",
    "topic": "차명계좌와 증여추정",
-   "status": "pending"
+   "status": "done",
+   "id": "nominee-account-gift-presumption"
   },
   {
    "no": 52,
    "category": "종합소득세",
    "topic": "기타소득 300만원 분리과세",
-   "status": "pending"
+   "status": "done",
+   "id": "other-income-3m-separate-taxation"
   },
   {
    "no": 53,
    "category": "부가가치세",
    "topic": "의제매입세액공제(음식점)",
-   "status": "pending"
+   "status": "done",
+   "id": "restaurant-deemed-input-vat-credit"
   },
   {
    "no": 54,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -237,19 +237,22 @@
    "no": 54,
    "category": "상속세",
    "topic": "상속세 세무조사 대비",
-   "status": "pending"
+   "status": "done",
+   "id": "inheritance-audit-checklist"
   },
   {
    "no": 55,
    "category": "세액공제·감면",
    "topic": "투자세액공제(통합투자세액공제)",
-   "status": "pending"
+   "status": "done",
+   "id": "integrated-investment-credit-2026"
   },
   {
    "no": 56,
    "category": "재산세·종합부동산세",
    "topic": "종부세 합산배제 신고",
-   "status": "pending"
+   "status": "done",
+   "id": "jongbu-rental-exclusion-filing"
   },
   {
    "no": 57,

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "note": "매일 3편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
+ "updated": "2026-12-10",
+ "note": "매일 5편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
    "no": 21,
@@ -258,31 +258,36 @@
    "no": 57,
    "category": "양도소득세",
    "topic": "상가 양도 시 부가세·양도세 함께 보기",
-   "status": "pending"
+   "status": "done",
+   "id": "commercial-building-sale-vat-transfer-tax"
   },
   {
    "no": 58,
    "category": "증여세",
    "topic": "보험금 수령인과 보험료 납부자 다를 때",
-   "status": "pending"
+   "status": "done",
+   "id": "insurance-proceeds-gift-tax"
   },
   {
    "no": 59,
    "category": "상속세",
    "topic": "상속 부동산 감정평가 활용",
-   "status": "pending"
+   "status": "done",
+   "id": "inherited-property-appraisal"
   },
   {
    "no": 60,
    "category": "종합소득세",
    "topic": "사업자 경비 처리 기준과 증빙",
-   "status": "pending"
+   "status": "done",
+   "id": "business-expense-qualified-receipts"
   },
   {
    "no": 61,
    "category": "양도소득세",
    "topic": "양도·취득 시기(잔금일·등기일) 판단",
-   "status": "pending"
+   "status": "done",
+   "id": "transfer-acquisition-date-rules"
   },
   {
    "no": 62,

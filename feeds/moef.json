@@ -2,8 +2,15 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080213",
+      "date": "2026-12-11",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202",
@@ -274,13 +281,6 @@
       "title": "「한중일 및 아세안+3 재무차관 및 중앙은행  부총재 회의」 참석 및 주요인사 면담 결과",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080066",
       "date": "2026-11-27",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "개인투자용 국채 12월 발행 미실시",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080049",
-      "date": "2026-11-26",
       "summary": "",
       "tax": false
     },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "매일 5편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
  "items": [
   {
@@ -293,31 +293,36 @@
    "no": 62,
    "category": "법인세",
    "topic": "기업업무추진비 한도 계산",
-   "status": "pending"
+   "status": "done",
+   "id": "entertainment-expense-limit-calc"
   },
   {
    "no": 63,
    "category": "증여세",
    "topic": "배우자 증여 6억 공제 활용 전략",
-   "status": "pending"
+   "status": "done",
+   "id": "spouse-gift-600m-deduction"
   },
   {
    "no": 64,
    "category": "종합소득세",
    "topic": "업무용 승용차 비용 처리",
-   "status": "pending"
+   "status": "done",
+   "id": "sole-proprietor-business-car-expense"
   },
   {
    "no": 65,
    "category": "부가가치세",
    "topic": "세금계산서 발급 시기와 가산세",
-   "status": "pending"
+   "status": "done",
+   "id": "tax-invoice-timing-penalty"
   },
   {
    "no": 66,
    "category": "상속세",
    "topic": "상속세와 취득세 함께 보기",
-   "status": "pending"
+   "status": "done",
+   "id": "inheritance-tax-and-acquisition-tax"
   },
   {
    "no": 67,

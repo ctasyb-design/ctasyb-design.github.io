@@ -2,8 +2,22 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223",
+      "date": "2026-12-13",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222",
+      "date": "2026-12-13",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080213",
@@ -267,20 +281,6 @@
       "title": "아세안+3 거시경제조사기구(AMRO)  2026 연례협의 실시",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080089",
       "date": "2026-11-29",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "시장상황점검회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080084",
-      "date": "2026-11-27",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "「한중일 및 아세안+3 재무차관 및 중앙은행  부총재 회의」 참석 및 주요인사 면담 결과",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080066",
-      "date": "2026-11-27",
       "summary": "",
       "tax": false
     },

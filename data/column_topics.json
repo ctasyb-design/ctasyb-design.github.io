@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "매일 5편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
   "items": [
     {
@@ -363,31 +363,36 @@
       "no": 72,
       "category": "종합소득세",
       "topic": "가족 인건비 경비 처리",
-      "status": "pending"
+      "status": "done",
+      "id": "family-employee-wage-expense"
     },
     {
       "no": 73,
       "category": "양도소득세",
       "topic": "양도차손 통산과 합산 신고",
-      "status": "pending"
+      "status": "done",
+      "id": "transfer-loss-netting-same-year"
     },
     {
       "no": 74,
       "category": "법인세",
       "topic": "법인 감가상각과 절세",
-      "status": "pending"
+      "status": "done",
+      "id": "corporate-depreciation-method-choice"
     },
     {
       "no": 75,
       "category": "증여세",
       "topic": "증여세 신고기한과 가산세",
-      "status": "pending"
+      "status": "done",
+      "id": "gift-tax-deadline-late-penalty"
     },
     {
       "no": 76,
       "category": "종합소득세",
       "topic": "노란우산공제 소득공제",
-      "status": "pending"
+      "status": "done",
+      "id": "yellow-umbrella-income-deduction"
     },
     {
       "no": 77,

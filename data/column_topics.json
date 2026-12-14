@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "매일 5편씩 status=pending 인 주제를 번호 순서대로 작성하고 status를 done, id를 기록합니다. 135번 이후 주제는 참고 사이트에서 다룬 분야 가운데 빠진 것을 사무소 표현으로 다시 정한 것이며, 본문은 법령을 직접 확인해 새로 씁니다.",
   "items": [
     {
@@ -398,31 +398,36 @@
       "no": 77,
       "category": "부가가치세",
       "topic": "신용카드 매출세액공제",
-      "status": "pending"
+      "status": "done",
+      "id": "card-sales-vat-credit-2027"
     },
     {
       "no": 78,
       "category": "상속세",
       "topic": "상속 채무·장례비 공제 증빙",
-      "status": "pending"
+      "status": "done",
+      "id": "inheritance-debt-funeral-deduction-proof"
     },
     {
       "no": 79,
       "category": "세액공제·감면",
       "topic": "최저한세와 공제 순서",
-      "status": "pending"
+      "status": "done",
+      "id": "minimum-tax-credit-order"
     },
     {
       "no": 80,
       "category": "양도소득세",
       "topic": "부부 공동명의 주택 양도세 절세 효과",
-      "status": "pending"
+      "status": "done",
+      "id": "couple-joint-ownership-transfer-tax"
     },
     {
       "no": 81,
       "category": "증여세",
       "topic": "증여세 연부연납",
-      "status": "pending"
+      "status": "done",
+      "id": "gift-tax-installment-payment"
     },
     {
       "no": 82,

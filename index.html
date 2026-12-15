@@ -534,7 +534,7 @@ function colList(){
   return ((S.cols&&S.cols.items)||[]).filter(x => (c==="전체"||x.category===c) && (!q || [x.title,x.summary,(x.keywords||[]).join(" "),x.category].join(" ").toLowerCase().includes(q)));
 }
 /* 홈페이지 공통 분류: 세무 칼럼·세무 블로그·네이버 블로그가 같은 이름과 순서를 씁니다 */
-const COL_ORDER = ["양도소득세","상속·증여세","종합소득세","법인세","부가가치세","세액공제·감면","연말정산·급여","세법개정"];
+const COL_ORDER = ["양도소득세","상속·증여세","종합소득세","법인세","부가가치세","재산세·종합부동산세","세액공제·감면","연말정산·급여","국세행정·세무조사","세법개정"];
 const colRank = c => { const i = COL_ORDER.indexOf(c); return i < 0 ? 99 : i; };
 /* 전체 보기(검색어 없음)일 때는 분야별 제목 아래에 나눠 보여 주고, 분야 선택·검색 시에는 한 목록으로 보여 줍니다 */
 function colListHtml(){
@@ -548,6 +548,14 @@ function colRow(x){ return `<a href="#column-${esc(x.id)}"><span class="no num">
 function blogList(){
   const q = (S.blogQ||"").trim().toLowerCase();
   return S.posts.items.filter(p => (S.blogFilter==="전체" || p.category===S.blogFilter) && (!q || [p.title,p.summary,(p.keywords||[]).join(" "),p.category].join(" ").toLowerCase().includes(q)));
+}
+/* 세무 블로그: 전체 보기(검색어 없음)일 때는 세목별 항목 아래에 나눠 보여 주고, 세목 선택·검색 시에는 한 목록으로 보여 줍니다 */
+function blogListHtml(){
+  const list = blogList(), q = (S.blogQ||"").trim();
+  if(!list.length) return '<div class="empty">찾는 글이 없습니다.</div>';
+  if(S.blogFilter!=="전체" || q) return `<div class="posts">${list.map(postRow).join("")}</div>`;
+  const g = {}; list.forEach(p => (g[p.category] = g[p.category] || []).push(p));
+  return Object.keys(g).sort((a,b)=>colRank(a)-colRank(b)).map(k => `<div class="col-group"><h3 class="gh">${esc(k)} <small class="num">${g[k].length}편</small></h3><div class="posts">${g[k].slice().sort((a,b)=>a.date<b.date?1:-1).map(postRow).join("")}</div></div>`).join("");
 }
 const QR_CARD = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMYAAADGAQAAAACh4MLwAAABd0lEQVR42u1YsW3EQAyjIgMpdRtkFHmzrCaP8hvIpQEZTHFnIEXSpFKRK67wNQIlUqSF+Pncb/jt/L8AYAKAJpSEUTmB9GpRtZOExSU787hkV5LZBVGRHfD3hAxsAE7ZWnX7lALq/IRFw0m8BzYc+tpb1UYG4BtA8h6AsbrUdojIpOp27pq4RWT00JB5ErX0xOeHaqFvzvTZWeaSO6a3qI1RRqaXBeBktNFeMF1JTSdZFpoLySa4ASiLua0KDotqg9ushwxlFFDGsjZcIAuu6QV02vVgYiIGABZMKEOzhw+xAFCzsNcOi2v41UZ7Cz7Vg4zV4jbzpulPW50PW6vJzkrAQtNr3dQu+kbAmdB0ZUxbXk08+SlMbBb3OO6BOuUW0WzlQ5xPNxvtrCdnkQGbIowu+rZyFnHuzGORtEs+dcAnEeoJMn30DXDl8iGaWHauUc7yaxww3h+heXTJC+kklWR6rTXRZi9842lZMJ3ZZN7k/x/Xn16+AEssVYzcZlO8AAAAAElFTkSuQmCC";
 function ctaBox(){
@@ -759,13 +767,14 @@ const VIEWS = {
       ${ctaBox()}</div></section>`;
   },
   blog(){
-    const cats = ["전체", ...[...new Set(S.posts.items.map(p=>p.category))].sort((a,b)=>colRank(a)-colRank(b))];
-    const list = blogList();
+    const cnt = {}; S.posts.items.forEach(p => cnt[p.category] = (cnt[p.category]||0) + 1);
+    const cats = ["전체", ...Object.keys(cnt).sort((a,b)=>colRank(a)-colRank(b))];
+    cnt["전체"] = S.posts.items.length;
     return `<section class="block"><div class="wrap" style="max-width:900px">
       <div class="sec-head"><div><h2>세무 블로그</h2><p>바뀐 세법을 내 상황에 맞게 해석해 드리는 실무 가이드입니다.</p></div></div>
-      <div class="filters">${cats.map(c=>`<button class="chip ${S.blogFilter===c?"on":""}" data-bcat="${esc(c)}">${esc(c)}</button>`).join("")}</div>
+      <div class="filters" role="group" aria-label="세목"><span class="flabel">세목</span>${cats.map(c=>`<button class="chip ${S.blogFilter===c?"on":""}" data-bcat="${esc(c)}">${esc(c)}(${cnt[c]})</button>`).join("")}</div>
       <div class="filters"><input class="search" id="blogQ" aria-label="블로그 글 검색" placeholder="글 검색 (예: 중간예납, 증여, 법인세율)" value="${esc(S.blogQ||"")}"></div>
-      <div class="posts" id="postList">${list.map(postRow).join("") || '<div class="empty">찾는 글이 없습니다.</div>'}</div>${naverBox(6)}
+      <div id="postList">${blogListHtml()}</div>${naverBox(6)}
     </div></section>`;
   },
   columns(){
@@ -921,7 +930,7 @@ function bind(v, arg){
   }
   if(v==="blog"){
     document.querySelectorAll("[data-bcat]").forEach(b => b.onclick = () => { S.blogFilter = b.dataset.bcat; $("#app").innerHTML = VIEWS.blog(); bind("blog"); });
-    $("#blogQ").oninput = e => { S.blogQ = e.target.value; $("#postList").innerHTML = blogList().map(postRow).join("") || '<div class="empty">찾는 글이 없습니다.</div>'; };
+    $("#blogQ").oninput = e => { S.blogQ = e.target.value; $("#postList").innerHTML = blogListHtml(); };
   }
   if(v==="contact"){
     $("#inq").onsubmit = e => {

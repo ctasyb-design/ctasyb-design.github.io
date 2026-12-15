@@ -94,8 +94,14 @@ for p in posts:
     body = f'<a class="more" href="/blog/">세무 블로그 목록</a><div class="meta" style="margin-top:22px"><span class="tag">{e(p["category"])}</span><span>{p["date"]}</span><span>대상: {e(p["target"])}</span><span>{e(office["ceo"])}</span></div><h1>{e(p["title"])}</h1>{card_img(p)}<article class="post-body">{clean(p["body"])}<div class="kw">{"".join(f"<span>#{e(k)}</span>" for k in p["keywords"])}</div>{rights(p["date"], "글")}</article>'
     open(f'{OUT}/blog/{p["id"]}.html', 'w').write(page(f'{p["title"]} | {office["name"]}', p['summary'], f'blog/{p["id"]}.html', body, f'cards/{p["id"]}.png' if p.get('card') else None))
     urls.append((f'blog/{p["id"]}.html', '0.8'))
-lst = ''.join(f'<a class="post{" has-card" if p.get("card") else ""}" href="/blog/{p["id"]}.html"><div class="pd num">{p["date"]}<br><span class="tag">{e(p["category"])}</span></div><div><h3>{e(p["title"])}</h3><p>{e(p["summary"])}</p></div>{thumb(p)}</a>' for p in posts)
-open(f'{OUT}/blog/index.html', 'w').write(page(f'세무 블로그 | {office["name"]}', '부산·경남 신영범세무회계사무소의 세법 해설과 절세 가이드', 'blog/', f'<h1>세무 블로그</h1><div class="posts">{lst}</div>'))
+TAX_ORDER = ['양도소득세','상속·증여세','종합소득세','법인세','부가가치세','재산세·종합부동산세','세액공제·감면','연말정산·급여','국세행정·세무조사','세법개정']  # 홈페이지 공통 세목 분류
+_trank = lambda k: TAX_ORDER.index(k) if k in TAX_ORDER else 99
+prow = lambda p: f'<a class="post{" has-card" if p.get("card") else ""}" href="/blog/{p["id"]}.html"><div class="pd num">{p["date"]}<br><span class="tag">{e(p["category"])}</span></div><div><h3>{e(p["title"])}</h3><p>{e(p["summary"])}</p></div>{thumb(p)}</a>'
+bcats = sorted({p['category'] for p in posts}, key=_trank)
+bcnt = lambda k: sum(1 for p in posts if p['category'] == k)
+bchips = '<div class="filters"><span class="flabel">세목</span>' + f'<a class="chip on" href="#all">전체({len(posts)})</a>' + ''.join(f'<a class="chip" href="#tax-{i}">{e(k)}({bcnt(k)})</a>' for i, k in enumerate(bcats)) + '</div>'
+bsecs = ''.join(f'<h2 id="tax-{i}" style="font-size:22px;margin-top:36px">{e(k)}({bcnt(k)})</h2><div class="posts">' + ''.join(prow(p) for p in sorted((p for p in posts if p['category'] == k), key=lambda p: p['date'], reverse=True)) + '</div>' for i, k in enumerate(bcats))
+open(f'{OUT}/blog/index.html', 'w').write(page(f'세무 블로그 | {office["name"]}', '부산·경남 신영범세무회계사무소의 세법 해설과 절세 가이드', 'blog/', f'<h1 id="all">세무 블로그</h1><p class="meta">총 {len(posts)}편 · 세목별 정리</p>{bchips}{bsecs}'))
 urls.append(('blog/', '0.9'))
 _cp = os.path.join(SRC, 'data', 'columns.json')
 _allcols = sorted(json.load(open(_cp))['items'], key=lambda c: c['no'], reverse=True) if os.path.exists(_cp) else []
@@ -129,7 +135,7 @@ if cols:
                 + (f'<h2 style="font-size:22px;margin-top:40px">같은 분야 칼럼</h2><div class="col-list">{rel}</div>' if rel else ''))
         open(f'{OUT}/column/{c["id"]}.html', 'w').write(page(f'{c["title"]} | {office["name"]}', c['summary'], f'column/{c["id"]}.html', body))
         urls.append((f'column/{c["id"]}.html', '0.7'))
-    ORDER = ['양도소득세','상속·증여세','종합소득세','법인세','부가가치세','세액공제·감면','연말정산·급여','세법개정']  # 홈페이지·네이버 블로그 공통 분류
+    ORDER = TAX_ORDER  # 홈페이지·네이버 블로그 공통 분류
     cats = sorted({c['category'] for c in cols}, key=lambda k: ORDER.index(k) if k in ORDER else 99)
     row = lambda c: f'<a href="/column/{c["id"]}.html"><span class="no num">{c["no"]}</span><div><h3><span class="tag">{e(c["category"])}</span>{e(c["title"])}</h3><p>{e(c["summary"])}</p></div></a>'
     chips = '<div class="filters"><span class="flabel">구분</span>' + f'<a class="chip on" href="#all">전체({len(cols)})</a>' + ''.join(f'<a class="chip" href="#cat-{i}">{e(k)}({sum(1 for c in cols if c["category"]==k)})</a>' for i, k in enumerate(cats)) + '</div>'

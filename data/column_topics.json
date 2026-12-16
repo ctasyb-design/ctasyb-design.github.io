@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "2026-12-15 변경: 매일 5편은 가장 최근에 나온 세법·세무 소식(정부 발표, 개정 법령, 판결·결정, 세무 기사)부터 골라 202번 이후 번호로 쓰고 basis에 근거를 적습니다. 5편이 안 될 때만 status=pending 주제(87~134번)를 번호순으로 채웁니다. status=hold(135~201번)는 다른 사이트가 다룬 분야를 참고해 정한 주제라 저작권 원칙에 따라 쓰지 않습니다.",
  "items": [
   {
@@ -1193,6 +1193,46 @@
    "status": "done",
    "id": "tax-arrears-asset-tracing-relief",
    "basis": "국세청 2026.12.15. 고액체납자 재산추적 발표"
+  },
+  {
+   "no": 207,
+   "category": "세액공제·감면",
+   "topic": "임신 중 취득 차량의 다자녀 취득세 감면",
+   "status": "done",
+   "id": "multi-child-car-acquisition-tax-pregnancy",
+   "basis": "조심 2026방0948(2026.10.8. 결정, 2026.12.14. 보도)"
+  },
+  {
+   "no": 208,
+   "category": "종합소득세",
+   "topic": "인적용역 원천징수세율 3.3%→2.2%",
+   "status": "done",
+   "id": "freelancer-withholding-2-2-percent-payer-guide",
+   "basis": "소득세법 §129 개정(2026.12.2. 국회 통과, 2026.12.15. 공포안 국무회의 의결)"
+  },
+  {
+   "no": 209,
+   "category": "종합소득세",
+   "topic": "모두채움 예약신고 시범운영",
+   "status": "done",
+   "id": "prefilled-return-reservation-2027",
+   "basis": "국세청·감사원 2026.12.15. 종합소득세 모두채움 예약신고 공개"
+  },
+  {
+   "no": 210,
+   "category": "양도소득세",
+   "topic": "부모·장모 동거 시 별도세대 판정과 1주택 비과세",
+   "status": "done",
+   "id": "separate-household-parents-in-law-exemption",
+   "basis": "조심 2026서1881(2026.11.19. 결정, 2026.12.15. 보도)"
+  },
+  {
+   "no": 211,
+   "category": "재산세·종합부동산세",
+   "topic": "2027년 표준주택 공시가격(안) 열람과 의견 제출",
+   "status": "done",
+   "id": "standard-house-price-opinion-2027",
+   "basis": "국토교통부 2027년 표준지·표준주택 공시가격(안) 열람 개시(2026.12.16.)"
   }
  ]
 }

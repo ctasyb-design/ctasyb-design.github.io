@@ -2,7 +2,7 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "title": "제14차 관계부처 합동 일자리전담반(TF) 개최",
@@ -21,6 +21,27 @@
     {
       "title": "국제입찰 대상금액 변경 고시",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080243",
+      "date": "2026-12-16",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "거시경제·정책 전문가 간담회 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080247",
+      "date": "2026-12-16",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "제4차 외환건전성협의회 겸 MSCI 선진국 지수 편입 추진 TF 회의 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080254",
+      "date": "2026-12-16",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "국가바이오혁신위원회 제2차 전체회의 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080256",
       "date": "2026-12-16",
       "summary": "",
       "tax": false
@@ -96,6 +117,20 @@
       "tax": false
     },
     {
+      "title": "우리 청년 5명, 글로벌 기후 금융 무대에 진출",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080193",
+      "date": "2026-12-09",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "무늬만 Made In Korea,  한국을 경유한 우회 수출 대응 방안 마련",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080178",
+      "date": "2026-12-09",
+      "summary": "",
+      "tax": false
+    },
+    {
       "title": "경제협력개발기구(OECD) 고위급 투자위원회의 참석 및 주요인사 면담",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080176",
       "date": "2026-12-09",
@@ -119,20 +154,6 @@
     {
       "title": "비상경제장관회의 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080181",
-      "date": "2026-12-09",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "우리 청년 5명, 글로벌 기후 금융 무대에 진출",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080193",
-      "date": "2026-12-09",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "무늬만 Made In Korea,  한국을 경유한 우회 수출 대응 방안 마련",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080178",
       "date": "2026-12-09",
       "summary": "",
       "tax": false
@@ -260,20 +281,6 @@
       "title": "비상경제장관회의 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080112",
       "date": "2026-12-02",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "[보도참고] 정부, 정년연장 특위 법안 발의 결정 존중",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080130",
-      "date": "2026-12-02",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "한일 양자간 통화스왑 연장 계약 체결",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080102",
-      "date": "2026-12-01",
       "summary": "",
       "tax": false
     },

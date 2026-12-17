@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "2026-12-15 변경: 매일 5편은 가장 최근에 나온 세법·세무 소식(정부 발표, 개정 법령, 판결·결정, 세무 기사)부터 골라 202번 이후 번호로 쓰고 basis에 근거를 적습니다. 5편이 안 될 때만 status=pending 주제(87~134번)를 번호순으로 채웁니다. status=hold(135~201번)는 다른 사이트가 다룬 분야를 참고해 정한 주제라 저작권 원칙에 따라 쓰지 않습니다.",
  "items": [
   {
@@ -1233,6 +1233,46 @@
    "status": "done",
    "id": "standard-house-price-opinion-2027",
    "basis": "국토교통부 2027년 표준지·표준주택 공시가격(안) 열람 개시(2026.12.16.)"
+  },
+  {
+   "no": 212,
+   "category": "양도소득세",
+   "topic": "개발지역 토지·이축권·이주자택지 양도소득세",
+   "status": "done",
+   "id": "development-area-land-sale-hidden-price",
+   "basis": "국세청 2026.12.9. 개발지역 탈세 혐의자 84명 세무조사 발표, 대구고등법원 2008누1703"
+  },
+  {
+   "no": 213,
+   "category": "세액공제·감면",
+   "topic": "중소기업 취업자 소득세 감면 신청",
+   "status": "done",
+   "id": "sme-employee-income-tax-reduction-2026",
+   "basis": "국세청 2026.12.10. 중소기업 17만5천곳 우편 안내·12.16. 근로자 34만5천명 안내"
+  },
+  {
+   "no": 214,
+   "category": "세액공제·감면",
+   "topic": "혼인세액공제 종료와 2027년 혼인지원금 비교",
+   "status": "done",
+   "id": "marriage-tax-credit-deadline-vs-grant-2027",
+   "basis": "국세청 2026.12.16. 연말정산 안내(혼인·출산 항목 신설), 2027년 예산(2026.12.2. 국회 통과)"
+  },
+  {
+   "no": 215,
+   "category": "연말정산·급여",
+   "topic": "연말정산 부양가족 소득요건과 과다공제",
+   "status": "done",
+   "id": "dependent-income-limit-year-end-errors",
+   "basis": "국세청 2026.12.16. 연말정산 안내(과다공제 주의), 소득세법 §50 개정(2026.12.2. 국회 통과)"
+  },
+  {
+   "no": 216,
+   "category": "연말정산·급여",
+   "topic": "맞벌이 주말부부 월세 세액공제 각자 적용",
+   "status": "done",
+   "id": "weekend-couple-monthly-rent-credit-2026",
+   "basis": "국세청 2026.12.16. 연말정산 맞춤형 안내, 조세특례제한법 §95의2②(법률 제21223호)"
   }
  ]
 }

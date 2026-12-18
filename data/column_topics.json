@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "2026-12-15 변경: 매일 5편은 가장 최근에 나온 세법·세무 소식(정부 발표, 개정 법령, 판결·결정, 세무 기사)부터 골라 202번 이후 번호로 쓰고 basis에 근거를 적습니다. 5편이 안 될 때만 status=pending 주제(87~134번)를 번호순으로 채웁니다. status=hold(135~201번)는 다른 사이트가 다룬 분야를 참고해 정한 주제라 저작권 원칙에 따라 쓰지 않습니다.",
  "items": [
   {
@@ -468,19 +468,22 @@
    "no": 87,
    "category": "종합소득세",
    "topic": "종합소득세 경정청구와 환급",
-   "status": "pending"
+   "status": "done",
+   "id": "income-tax-amended-refund-claim"
   },
   {
    "no": 88,
    "category": "부가가치세",
    "topic": "폐업 시 잔존재화 부가세",
-   "status": "pending"
+   "status": "done",
+   "id": "business-closure-remaining-goods-vat"
   },
   {
    "no": 89,
    "category": "상속세",
    "topic": "해외 재산 상속 신고",
-   "status": "pending"
+   "status": "done",
+   "id": "overseas-property-inheritance-filing"
   },
   {
    "no": 90,
@@ -1273,6 +1276,22 @@
    "status": "done",
    "id": "weekend-couple-monthly-rent-credit-2026",
    "basis": "국세청 2026.12.16. 연말정산 맞춤형 안내, 조세특례제한법 §95의2②(법률 제21223호)"
+  },
+  {
+   "no": 217,
+   "category": "종합소득세",
+   "topic": "가상자산 거래소 이벤트 보상의 기타소득 과세",
+   "status": "done",
+   "id": "crypto-event-reward-other-income",
+   "basis": "서울행정법원 2026.11.13. 선고 2025구합54436(2026.12.8. 보도)"
+  },
+  {
+   "no": 218,
+   "category": "세액공제·감면",
+   "topic": "근로장려금 반기분 지급과 정산·환수",
+   "status": "done",
+   "id": "earned-income-credit-half-year-settlement",
+   "basis": "국세청 2026.12.17. 2026년 귀속 상반기분 근로장려금 110만 가구 5,382억원 지급"
   }
  ]
 }

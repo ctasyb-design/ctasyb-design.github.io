@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "2026-12-15 변경: 매일 5편은 가장 최근에 나온 세법·세무 소식(정부 발표, 개정 법령, 판결·결정, 세무 기사)부터 골라 202번 이후 번호로 쓰고 basis에 근거를 적습니다. 5편이 안 될 때만 status=pending 주제(87~134번)를 번호순으로 채웁니다. status=hold(135~201번)는 다른 사이트가 다룬 분야를 참고해 정한 주제라 저작권 원칙에 따라 쓰지 않습니다.",
  "items": [
   {
@@ -495,13 +495,15 @@
    "no": 91,
    "category": "증여세",
    "topic": "창업자금 증여세 과세특례",
-   "status": "pending"
+   "status": "done",
+   "id": "startup-fund-gift-tax-special-rate"
   },
   {
    "no": 92,
    "category": "상속세",
    "topic": "보험금·퇴직금의 상속재산 여부",
-   "status": "pending"
+   "status": "done",
+   "id": "insurance-severance-deemed-inheritance"
   },
   {
    "no": 93,
@@ -1292,6 +1294,30 @@
    "status": "done",
    "id": "earned-income-credit-half-year-settlement",
    "basis": "국세청 2026.12.17. 2026년 귀속 상반기분 근로장려금 110만 가구 5,382억원 지급"
+  },
+  {
+   "no": 219,
+   "category": "종합소득세",
+   "topic": "현금영수증 의무발행업종 추가(하숙업·놀이방)",
+   "status": "done",
+   "id": "cash-receipt-mandatory-boarding-playroom-2027",
+   "basis": "국세청 2026.12.14. 현금영수증 의무발행업종 144개 확대 안내(2027.1.1. 시행)"
+  },
+  {
+   "no": 220,
+   "category": "연말정산·급여",
+   "topic": "자녀 보육수당 비과세 확대와 초등 저학년 예체능 학원비 공제",
+   "status": "done",
+   "id": "childcare-allowance-arts-academy-credit-2026",
+   "basis": "국세청 2026.12.16. 연말정산 안내(보육수당 비과세 자녀 1인당 월 20만원, 초등 1·2학년 예체능 학원비 교육비 공제)"
+  },
+  {
+   "no": 221,
+   "category": "법인세",
+   "topic": "분식회계 과다납부 법인세의 세액공제 환급(법인세법 §58의3)",
+   "status": "done",
+   "id": "overstated-profit-corporate-tax-credit-refund",
+   "basis": "대법원 2026.10.30. 선고 2022두33811 판결(2026.12.18. 보도)"
   }
  ]
 }

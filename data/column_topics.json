@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "2026-12-15 변경: 매일 5편은 가장 최근에 나온 세법·세무 소식(정부 발표, 개정 법령, 판결·결정, 세무 기사)부터 골라 202번 이후 번호로 쓰고 basis에 근거를 적습니다. 5편이 안 될 때만 status=pending 주제(87~134번)를 번호순으로 채웁니다. status=hold(135~201번)는 다른 사이트가 다룬 분야를 참고해 정한 주제라 저작권 원칙에 따라 쓰지 않습니다.",
   "items": [
     {
@@ -704,7 +704,8 @@
       "no": 125,
       "category": "양도소득세",
       "topic": "상생임대주택 특례와 2026년 종료",
-      "status": "pending"
+      "status": "done",
+      "id": "win-win-lease-exemption-deadline-december-2026"
     },
     {
       "no": 126,
@@ -1353,6 +1354,46 @@
       "status": "done",
       "id": "busan-court-liquor-wholesale-tax-invoice-actual-supplier",
       "basis": "부산지방법원 2018구합23153 판결(2026.12.18. 조세금융신문 보도)"
+    },
+    {
+      "no": 226,
+      "category": "국세행정·세무조사",
+      "topic": "지목변경·신축 취득세와 성실신고확인제",
+      "status": "done",
+      "id": "land-category-change-new-building-acquisition-tax-verification",
+      "basis": "지방세법·지방세특례제한법 개정안 행안위 법안심사제1소위 통과(2026.12.18.), 부산시 지목변경 취득세 산정 개선 발표(2026.12.7.)"
+    },
+    {
+      "no": 227,
+      "category": "양도소득세",
+      "topic": "상생임대주택 특례 2026.12.31. 종료",
+      "status": "done",
+      "id": "win-win-lease-exemption-deadline-december-2026",
+      "basis": "소득세법 시행령 §155의3(대통령령 제36737호, 2026.10.1. 시행), 종료 임박 보도(2026.12.19.)"
+    },
+    {
+      "no": 228,
+      "category": "양도소득세",
+      "topic": "연말 주식 매도 마감과 대주주·해외주식 양도세",
+      "status": "done",
+      "id": "year-end-stock-sale-deadline-overseas-major-shareholder-2026",
+      "basis": "2026년 증시 폐장일 12.30.(한국거래소, 2026.12.17. 보도), 연말 매도 마감(2026.12.20. 보도), 소득세법 시행령 §157"
+    },
+    {
+      "no": 229,
+      "category": "재산세·종합부동산세",
+      "topic": "2027년 종합부동산세 1주택 실거주·비거주 공제",
+      "status": "done",
+      "id": "comprehensive-property-tax-2027-one-house-residence",
+      "basis": "종합부동산세법 개정(2026.12.2. 국회 통과, 2026.12.15. 공포안 국무회의 의결), 국회예산정책처 추계(2026.12.20. 보도)"
+    },
+    {
+      "no": 230,
+      "category": "양도소득세",
+      "topic": "이혼신고 전 주택 양도와 별도세대 판단",
+      "status": "done",
+      "id": "de-facto-divorce-separate-household-home-sale",
+      "basis": "국세청 과세전적부심사 결정(사실상 이혼 별도세대 인정, 2026.12.20. 이데일리 보도), 소득세법 §88 6호, 대법원 2017.9.7. 선고 2016두35083"
     }
   ]
 }

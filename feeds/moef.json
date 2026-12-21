@@ -2,8 +2,36 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "title": "디지털자산 과세 민관합동 워킹그룹 출범",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080275",
+      "date": "2026-12-21",
+      "summary": "",
+      "tax": true
+    },
+    {
+      "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080278",
+      "date": "2026-12-21",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "중소기업기술마켓 도약 한마당 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080292",
+      "date": "2026-12-21",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "경제현안간담회 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279",
+      "date": "2026-12-20",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "[보도참고] 「제9차 한미전략투자 운영위원회」 개최, 텍사스 가스복합화력발전 프로젝트 2차 투자금 76억불 집행 의결",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080273",
@@ -250,20 +278,6 @@
       "tax": false
     },
     {
-      "title": "「외국환거래법」 일부개정법률 등 시행",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080120",
-      "date": "2026-12-03",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "범부처 민생안정지원단, 소공인 지원 현장 방문",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080125",
-      "date": "2026-12-03",
-      "summary": "",
-      "tax": false
-    },
-    {
       "title": "[보도참고] 2026년 가계금융복지조사 주요내용 및 시사점",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080133",
       "date": "2026-12-03",
@@ -276,13 +290,6 @@
       "date": "2026-12-03",
       "summary": "",
       "tax": true
-    },
-    {
-      "title": "'26.11월 소비자물가 동향",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080117",
-      "date": "2026-12-02",
-      "summary": "",
-      "tax": false
     },
     {
       "title": "산업 경쟁력 강화 및 민생 안정을 위해  내년도 할당관세 추진",

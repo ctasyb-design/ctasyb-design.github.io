@@ -2,8 +2,15 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "title": "채권 발행기관 협의체 제5차 회의 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080328",
+      "date": "2026-12-22",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "「2027년 경제정책방향」 발표",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080312",
@@ -33,13 +40,6 @@
       "tax": false
     },
     {
-      "title": "지역상권 혁신 관계부처 TF 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080310",
-      "date": "2026-12-22",
-      "summary": "",
-      "tax": false
-    },
-    {
       "title": "「3대 민생 프로젝트」 추진방안 발표",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080301",
       "date": "2026-12-22",
@@ -49,6 +49,13 @@
     {
       "title": "「국민일자리 프로젝트」 발표",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080320",
+      "date": "2026-12-22",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "지역상권 혁신 관계부처 TF 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080310",
       "date": "2026-12-22",
       "summary": "",
       "tax": false
@@ -274,13 +281,6 @@
       "title": "비상경제장관회의 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080181",
       "date": "2026-12-09",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "제13회 「KTB(Korea Treasury Bond)) 국제 컨퍼런스」 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080160",
-      "date": "2026-12-08",
       "summary": "",
       "tax": false
     },

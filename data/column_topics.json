@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "2026-12-15 변경: 매일 5편은 가장 최근에 나온 세법·세무 소식(정부 발표, 개정 법령, 판결·결정, 세무 기사)부터 골라 202번 이후 번호로 쓰고 basis에 근거를 적습니다. 5편이 안 될 때만 status=pending 주제(87~134번)를 번호순으로 채웁니다. status=hold(135~201번)는 다른 사이트가 다룬 분야를 참고해 정한 주제라 저작권 원칙에 따라 쓰지 않습니다.",
  "items": [
   {
@@ -530,7 +530,8 @@
    "no": 96,
    "category": "증여세",
    "topic": "주식 증여 시 비상장주식 평가",
-   "status": "pending"
+   "status": "done",
+   "id": "unlisted-stock-gift-valuation-supplementary-method"
   },
   {
    "no": 97,
@@ -1514,6 +1515,38 @@
    "status": "done",
    "id": "high-dividend-separate-taxation-first-filing-2027",
    "basis": "재정경제부 「2027년 경제정책방향」 발표(2026.12.22., 고배당기업 분리과세 주주환원형 요건 2027년 1월 추가), 조특법 §104의27(2026.1.1. 이후 지급 배당 적용)"
+  },
+  {
+   "no": 249,
+   "category": "종합소득세",
+   "topic": "개인투자용 국채 세금 총정리",
+   "status": "done",
+   "id": "retail-government-bond-separate-taxation-2027-january",
+   "basis": "재정경제부 「2027년 1월 개인투자용 국채 발행계획」(2026.12.24., 청약 2027.1.11.~1.15.), 조특법 §91조의23"
+  },
+  {
+   "no": 248,
+   "category": "국세행정·세무조사",
+   "topic": "특별재난지역 세정지원 총정리",
+   "status": "done",
+   "id": "special-disaster-area-tax-support-disaster-loss-credit",
+   "basis": "국세청 제주 서귀포시 특별재난지역(2026.12.23. 지정) 세정지원 발표(2026.12.24.), 소득세법·법인세법 §58"
+  },
+  {
+   "no": 247,
+   "category": "세액공제·감면",
+   "topic": "고향사랑기부 세액공제 총정리",
+   "status": "done",
+   "id": "hometown-love-donation-credit-year-end-2026",
+   "basis": "한국세무사회 고향사랑기부 연말 안내(2026.12.24.), 조특법 §58"
+  },
+  {
+   "no": 246,
+   "category": "상속세",
+   "topic": "가업상속공제 개편 총정리",
+   "status": "done",
+   "id": "family-business-inheritance-deduction-reform-2027-july",
+   "basis": "개정 상증법 공포(2026.12.22., 2027.7.1. 이후 상속분 시행), 상증법 §18조의2·조특법 §30조의6"
   }
  ]
 }

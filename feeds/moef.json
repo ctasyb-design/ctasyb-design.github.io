@@ -2,8 +2,15 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "title": "경제현안간담회 개최",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080357",
+      "date": "2026-12-27",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "2027년 1월 개인투자용 국채 발행계획 발표",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080349",
@@ -273,13 +280,6 @@
     {
       "title": "KSP 업계 라운드 테이블 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080190",
-      "date": "2026-12-09",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "우리 청년 5명, 글로벌 기후 금융 무대에 진출",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080193",
       "date": "2026-12-09",
       "summary": "",
       "tax": false

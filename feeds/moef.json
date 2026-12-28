@@ -2,8 +2,43 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "title": "\"알차게 배우고 마음껏 누볐습니다\"",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080359",
+      "date": "2026-12-28",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "주가 누르기 방지 제도를 우회하지 못하도록 적용 제외요건, 납세자 반증 인정 사유 등을 엄격하고 객관적으로 정하겠습니다.",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080361",
+      "date": "2026-12-28",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "[보도참고] 한국은행 세종 이전에 대한 오해와 진실, 상세히 설명드립니다",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080370",
+      "date": "2026-12-28",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "[보도참고] 외환당국-국민연금 외환스왑",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080372",
+      "date": "2026-12-28",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "재정경제부, 2026년을 빛낸 정책 MVP 선정",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080373",
+      "date": "2026-12-28",
+      "summary": "",
+      "tax": false
+    },
     {
       "title": "경제현안간담회 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080357",
@@ -250,39 +285,11 @@
       "tax": false
     },
     {
-      "title": "확대 거시경제금융회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200",
-      "date": "2026-12-10",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080195",
-      "date": "2026-12-10",
-      "summary": "",
-      "tax": false
-    },
-    {
       "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203",
       "date": "2026-12-10",
       "summary": "",
       "tax": true
-    },
-    {
-      "title": "권대영 제1차관, 서비스산업총연합회 창립 14주년 기념행사 축사",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080199",
-      "date": "2026-12-10",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "KSP 업계 라운드 테이블 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080190",
-      "date": "2026-12-09",
-      "summary": "",
-      "tax": false
     },
     {
       "title": "[보도참고] 중소기업 및 소상공인 관련 달라지는 조세제도",

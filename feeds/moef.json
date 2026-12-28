@@ -2,7 +2,7 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "title": "\"알차게 배우고 마음껏 누볐습니다\"",
@@ -14,6 +14,13 @@
     {
       "title": "주가 누르기 방지 제도를 우회하지 못하도록 적용 제외요건, 납세자 반증 인정 사유 등을 엄격하고 객관적으로 정하겠습니다.",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080361",
+      "date": "2026-12-28",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "\"민생침해에는 단호하게, 국민의 불편에는 한발 먼저!\"...도전과 선제적 대응으로 빛난 적극행정 주역들",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080362",
       "date": "2026-12-28",
       "summary": "",
       "tax": false
@@ -274,13 +281,6 @@
       "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080213",
       "date": "2026-12-11",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202",
-      "date": "2026-12-10",
       "summary": "",
       "tax": false
     },

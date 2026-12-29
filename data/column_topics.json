@@ -518,7 +518,9 @@
    "no": 94,
    "category": "양도소득세",
    "topic": "주택 수에서 빠지는 주택(조특법 특례주택)",
-   "status": "pending"
+   "status": "done",
+   "id": "second-home-population-decline-area-one-house-2029",
+   "basis": "개정 조세특례제한법 국회 통과(2026.12.2.)·공포(2026.12.22.) — 인구감소지역 주택 취득자 과세특례 2029.12.31.까지 연장, 재정경제부 2025년 세제개편 후속 시행령(2026.1.16. 발표, 인구감소관심지역 4억원), 2026 세제개편안(2026.8.3.), 조특법 §71의2"
   },
   {
    "no": 95,
@@ -545,25 +547,33 @@
    "no": 98,
    "category": "부가가치세",
    "topic": "부동산 임대 간주임대료 부가세",
-   "status": "pending"
+   "status": "done",
+   "id": "commercial-lease-deposit-deemed-rent-vat",
+   "basis": "부가가치세법 §29⑩·시행령 §65·§41②·§71①, 시행규칙 §47(정기예금이자율)"
   },
   {
    "no": 99,
    "category": "상속세",
    "topic": "유언·유류분 분쟁과 세금",
-   "status": "pending"
+   "status": "done",
+   "id": "legally-reserved-portion-return-inheritance-tax",
+   "basis": "민법 §1112·§1115·§1117(2026.3. 시행 개정 민법 포함), 헌법재판소 2024.4.25. 유류분 결정, 상증법 §3의2·§79①·시행령 §81, 국세기본법 §45의2②"
   },
   {
    "no": 100,
    "category": "양도소득세",
    "topic": "오피스텔 주택 수 판단과 양도세",
-   "status": "pending"
+   "status": "done",
+   "id": "officetel-house-count-capital-gains-acquisition-tax",
+   "basis": "소득세법 §88 7호, 지방세법 §11①7호·§13의3·§111·시행령 §28의4, 종부세법 §2, 부가가치세법 §10①"
   },
   {
    "no": 101,
    "category": "증여세",
    "topic": "현금 증여와 생활비·교육비 비과세 경계",
-   "status": "pending"
+   "status": "done",
+   "id": "living-education-expense-gift-tax-exemption-boundary",
+   "basis": "상증법 §46 5호·시행령 §35④·기본통칙 46-35-1, 상증법 §53·§53의2·§56·§69"
   },
   {
    "no": 102,

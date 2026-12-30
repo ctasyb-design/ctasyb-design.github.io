@@ -2,8 +2,50 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "title": "'26.11월 산업활동동향 및 평가",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080406",
+      "date": "2026-12-30",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "'26년 하반기 공급망안정화 선도사업자 선정 결과",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080398",
+      "date": "2026-12-29",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "국민에게 더 가까이, 일상은 더 편리하게 대국민 체감형 서비스 선정",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080380",
+      "date": "2026-12-29",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "현장과 정부를 잇는 민생대전환위원회 설치",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080389",
+      "date": "2026-12-29",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "2027년 국고채 발행계획 및 국채시장 정책방향",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080393",
+      "date": "2026-12-29",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "靑, 「월급방위대」 1호 과제로 「물가를 반영한 소득세 과표구간 합리적 개편 및 식대 비과세 상향」 발표",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080394",
+      "date": "2026-12-29",
+      "summary": "",
+      "tax": true
+    },
     {
       "title": "\"알차게 배우고 마음껏 누볐습니다\"",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080359",
@@ -239,48 +281,6 @@
       "title": "거시경제·정책 전문가 간담회 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080247",
       "date": "2026-12-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "제4차 외환건전성협의회 겸 MSCI 선진국 지수 편입 추진 TF 회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080254",
-      "date": "2026-12-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "국가바이오혁신위원회 제2차 전체회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080256",
-      "date": "2026-12-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "수출 1조불 달성 성과 확산을 위한 수출 플러스 간담회 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080238",
-      "date": "2026-12-15",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223",
-      "date": "2026-12-13",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222",
-      "date": "2026-12-13",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080213",
-      "date": "2026-12-11",
       "summary": "",
       "tax": false
     },

@@ -5,8 +5,22 @@
   "updated": "2026-12-30",
   "items": [
     {
+      "title": "[보도참고] 정부는 국회 논의내용을 충분히 검토하고,과세형평과 재정여건 등을 종합적으로 고려하여 소득세 과세표준 구간 조정 방안을 마련하였습니다.",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080422",
+      "date": "2026-12-30",
+      "summary": "",
+      "tax": true
+    },
+    {
       "title": "'26.11월 산업활동동향 및 평가",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080406",
+      "date": "2026-12-30",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "2027년 원/위안 직거래시장 시장조성자 선정",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080410",
       "date": "2026-12-30",
       "summary": "",
       "tax": false
@@ -266,20 +280,6 @@
     {
       "title": "[보도참고] '26.11월 고용동향 및 평가",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080242",
-      "date": "2026-12-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "국제입찰 대상금액 변경 고시",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080243",
-      "date": "2026-12-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "거시경제·정책 전문가 간담회 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080247",
       "date": "2026-12-16",
       "summary": "",
       "tax": false

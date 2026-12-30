@@ -2,11 +2,18 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
-      "title": "[보도참고] 정부는 국회 논의내용을 충분히 검토하고,과세형평과 재정여건 등을 종합적으로 고려하여 소득세 과세표준 구간 조정 방안을 마련하였습니다.",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080422",
+      "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080423",
+      "date": "2026-12-30",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "[보도참고] 금번 소득세 과세표준 구간 상향과 2년 주기 조정은 근로자·자영업자 등을 위한 소득세 체계의 합리적 개편입니다.",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080424",
       "date": "2026-12-30",
       "summary": "",
       "tax": true
@@ -24,6 +31,13 @@
       "date": "2026-12-30",
       "summary": "",
       "tax": false
+    },
+    {
+      "title": "[보도참고] 정부는 국회 논의내용을 충분히 검토하고,과세형평과 재정여건 등을 종합적으로 고려하여 소득세 과세표준 구간 조정 방안을 마련하였습니다.",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080422",
+      "date": "2026-12-30",
+      "summary": "",
+      "tax": true
     },
     {
       "title": "'26년 하반기 공급망안정화 선도사업자 선정 결과",
@@ -267,20 +281,6 @@
       "title": "[보도참고] 2026년 12월 최근 경제동향",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080260",
       "date": "2026-12-17",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "제14차 관계부처 합동 일자리전담반(TF) 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080241",
-      "date": "2026-12-16",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "[보도참고] '26.11월 고용동향 및 평가",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080242",
-      "date": "2026-12-16",
       "summary": "",
       "tax": false
     },

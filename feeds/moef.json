@@ -2,8 +2,22 @@
   "ministry": "재정경제부",
   "source": "재정경제부 누리집 RSS",
   "list": "https://www.mofe.go.kr",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "title": "'26.12월 소비자물가 동향",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080427",
+      "date": "2026-12-31",
+      "summary": "",
+      "tax": false
+    },
+    {
+      "title": "'26.11월 국세수입 동향",
+      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080407",
+      "date": "2026-12-31",
+      "summary": "",
+      "tax": true
+    },
     {
       "title": "2027년 일상 속 내 생활을 바꿀 혜택, 새해 달라지는 정책 350건을 한눈에",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080425",
@@ -267,20 +281,6 @@
       "title": "경제현안간담회 개최",
       "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279",
       "date": "2026-12-20",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "[보도참고] 「제9차 한미전략투자 운영위원회」 개최, 텍사스 가스복합화력발전 프로젝트 2차 투자금 76억불 집행 의결",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080273",
-      "date": "2026-12-18",
-      "summary": "",
-      "tax": false
-    },
-    {
-      "title": "비상경제장관회의 개최",
-      "link": "http://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080270",
-      "date": "2026-12-18",
       "summary": "",
       "tax": false
     },
